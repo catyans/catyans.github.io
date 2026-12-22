@@ -60,7 +60,6 @@
             <div class="nav-menu">
                 <a href="#home" class="nav-link">Home</a>
                 <a href="#research" class="nav-link">Research</a>
-                <a href="#publications" class="nav-link">Publications</a>
                 <a href="#projects" class="nav-link">Projects</a>
                 <a href="#contact" class="nav-link">Contact</a>
             </div>
@@ -115,10 +114,7 @@
                     <div class="news-section">
                         <h2>News</h2>
                         <ul class="news-list">
-                            <li><span class="news-date">[2026.09]</span> Paper accepted at <strong>NeurIPS 2026</strong> (CCF A) on error theory and optimal step selection for multi-step consistency models.</li>
-                            <li><span class="news-date">[2025]</span> Paper accepted at <strong>ICDE 2025</strong> (CCF A) on sketch-based telemetry and network measurement.</li>
                             <li><span class="news-date">[2022]</span> Joined Peking University as a Postdoctoral Researcher.</li>
-                            <li><span class="news-date">[2022]</span> Paper accepted at <strong>NSDI 2022</strong> (CCF A) on high-availability hybrid flow table management.</li>
                             <li><span class="news-date">[2022]</span> Received Ph.D. from Tsinghua University.</li>
                         </ul>
                     </div>
@@ -172,47 +168,8 @@
         </div>
     </section>
 
-    <!-- Publications Section -->
-    <section id="publications" class="section section-alt">
-        <div class="container">
-            <h2 class="section-title">Selected Publications</h2>
-            <ol class="pub-list">
-                <li class="pub-item">
-                    <div class="pub-title">Multi-step Consistency Models: A Complete Error Theory and Optimal Step Selection</div>
-                    <div class="pub-authors"><strong>Yanshu Wang</strong>, Rui Liu, Tong Yang</div>
-                    <div class="pub-venue"><span class="venue-badge">NeurIPS 2026</span> <span class="ccf-rank">CCF A</span> &mdash; Conference on Neural Information Processing Systems</div>
-                </li>
-                <li class="pub-item">
-                    <div class="pub-title">DaVinci Sketch: A Versatile Sketch for Efficient and Comprehensive Set Measurements</div>
-                    <div class="pub-authors"><strong>Yanshu Wang</strong>, Jianan Ji, Chao-Hsuan Liu, Hengyang Zhou, Tong Yang</div>
-                    <div class="pub-venue"><span class="venue-badge">ICDE 2025</span> <span class="ccf-rank">CCF A</span> &mdash; IEEE International Conference on Data Engineering</div>
-                </li>
-                <li class="pub-item">
-                    <div class="pub-title">Elixir: A High-performance and Low-cost Approach to Managing Hardware/Software Hybrid Flow Tables</div>
-                    <div class="pub-authors"><strong>Yanshu Wang</strong>, Dan Li, Yuanwei Lu, Jianping Wu, Hua Shao, Yutian Wang</div>
-                    <div class="pub-venue"><span class="venue-badge">NSDI 2022</span> <span class="ccf-rank">CCF A</span> &mdash; USENIX Symposium on Networked Systems Design and Implementation</div>
-                </li>
-                <li class="pub-item">
-                    <div class="pub-title">FastKeeper: A Fast Algorithm for Identifying Top-k Real-time Large Flows</div>
-                    <div class="pub-authors"><strong>Yanshu Wang</strong>, Dan Li, Jianping Wu</div>
-                    <div class="pub-venue"><span class="venue-badge">Globecom 2021</span> <span class="ccf-rank">CCF C</span> &mdash; IEEE Global Communications Conference</div>
-                </li>
-                <li class="pub-item">
-                    <div class="pub-title">BML: A High-performance, Low-cost Gradient Synchronization Algorithm for DML Training</div>
-                    <div class="pub-authors">Songtao Wang et al., including <strong>Yanshu Wang</strong></div>
-                    <div class="pub-venue"><span class="venue-badge">NeurIPS 2018</span> <span class="ccf-rank">CCF A</span> &mdash; Conference on Neural Information Processing Systems</div>
-                </li>
-            </ol>
-            <div class="pub-more">
-                <a href="https://scholar.google.com.hk/citations?hl=en&pli=1&user=PYehu7MAAAAJ" target="_blank" class="btn-link">
-                    View full publication list on Google Scholar <i class="fas fa-external-link-alt"></i>
-                </a>
-            </div>
-        </div>
-    </section>
-
     <!-- Projects Section -->
-    <section id="projects" class="section">
+    <section id="projects" class="section section-alt">
         <div class="container">
             <h2 class="section-title">Selected Projects</h2>
             <div class="projects-list">
@@ -229,7 +186,7 @@
                 </div>
                 <div class="project-item">
                     <h3>DaVinci: Unified Sketch for High-Throughput System &amp; Network Telemetry</h3>
-                    <p class="project-period">2022 &ndash; 2024 &middot; Published at ICDE 2025</p>
+                    <p class="project-period">2022 &ndash; 2024</p>
                     <p>Developed a unified sketch data structure that mitigates hash collisions and supports 9 types of set measurement tasks for fine-grained system monitoring. Achieved 90% memory savings and 40x throughput improvement over existing approaches.</p>
                     <div class="project-tags">
                         <span>System Telemetry</span>
@@ -240,7 +197,7 @@
                 </div>
                 <div class="project-item">
                     <h3>Elixir: Fault-Resilient Hybrid Flow Table Management</h3>
-                    <p class="project-period">2019 &ndash; 2022 &middot; Published at NSDI 2022</p>
+                    <p class="project-period">2019 &ndash; 2022</p>
                     <p>Proposed a hardware/software hybrid scheme for NFV gateway flow table management to sustain predictable service stability under heavy traffic. Achieved 50% resource reduction and 97% latency reduction compared to software-only approaches.</p>
                     <div class="project-tags">
                         <span>System Reliability</span>
@@ -251,7 +208,7 @@
                 </div>
                 <div class="project-item">
                     <h3>FastKeeper: Real-Time Heavy-Hitter &amp; Overload Detection</h3>
-                    <p class="project-period">2020 &ndash; 2021 &middot; Published at Globecom 2021</p>
+                    <p class="project-period">2020 &ndash; 2021</p>
                     <p>Designed a fast streaming algorithm for real-time identification of top-k large flows in high-speed networks, enabling timely traffic burst detection, congestion mitigation, and system overload protection.</p>
                     <div class="project-tags">
                         <span>Anomaly Detection</span>
@@ -261,7 +218,7 @@
                 </div>
                 <div class="project-item">
                     <h3>BML: Scalable Parameter Synchronization for Distributed Clusters</h3>
-                    <p class="project-period">2017 &ndash; 2018 &middot; Published at NeurIPS 2018</p>
+                    <p class="project-period">2017 &ndash; 2018</p>
                     <p>Designed a multidimensional ring topology for parameter synchronization across large-scale distributed compute clusters, mitigating communication bottlenecks and jitter while achieving 25&ndash;50% synchronization time reduction and 56.4% overall throughput improvement.</p>
                     <div class="project-tags">
                         <span>Distributed Systems</span>
@@ -274,7 +231,7 @@
     </section>
 
     <!-- Contact Section -->
-    <section id="contact" class="section section-alt">
+    <section id="contact" class="section">
         <div class="container">
             <h2 class="section-title">Contact</h2>
             <div class="contact-grid">

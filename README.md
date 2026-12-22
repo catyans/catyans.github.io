@@ -24,9 +24,8 @@ catyans.github.io/
 
 1. **Profile / About Me**: Introduction, research focus on system stability and reliability, news, and education
 2. **Research Interests**: System stability & reliability, observability & telemetry, distributed systems & synchronization, and network systems & data planes
-3. **Selected Publications**: Peer-reviewed publications in ICDE, NSDI, Globecom, and NeurIPS
-4. **Selected Projects**: System stability, telemetry, flow table management, overload detection, and cluster synchronization projects
-5. **Contact**: Email, LinkedIn, affiliation address, and Google Scholar
+3. **Selected Projects**: System stability, telemetry, flow table management, overload detection, and cluster synchronization projects
+4. **Contact**: Email, LinkedIn, affiliation address, and Google Scholar
 
 ## Local Preview
 
